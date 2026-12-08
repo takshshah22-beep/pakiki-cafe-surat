@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pakiki Cafe | Piplod &amp; Dumas Road, Surat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <!-- 0. Animated Intro Preloader -->
+    <div id="intro-overlay" class="intro-overlay" role="status" aria-live="polite" aria-label="Loading Pakiki Cafe Surat">
+        <div class="intro-logo">
+            <img src="images/pakiki-logo-light.svg" alt="Pakiki 16 Dimple Row House" class="logo-img-intro">
+        </div>
+
+        <div class="intro-stage">
+            <div class="animate-food-bounce intro-orb">
+                <div class="intro-orb-inner">
+                    <img id="intro-img" src="images/cold-brew.jpg" alt="Pakiki Cafe featured item">
+                </div>
+            </div>
+            <div class="animate-food-shadow intro-shadow"></div>
+        </div>
+
+        <div class="intro-caption">
+            <p id="intro-item-title" class="intro-title">Barrel Aged Cold Brew</p>
+            <p class="intro-kicker">PIPLOD &amp; DUMAS ROAD · FRESH FROM 6:00 AM</p>
+        </div>
+
+        <div class="intro-dots">
+            <span class="intro-dot active"></span>
+            <span class="intro-dot"></span>
+            <span class="intro-dot"></span>
+            <span class="intro-dot"></span>
+        </div>
+
+        <button type="button" id="skip-intro" class="skip-intro-btn">SKIP INTRO</button>
+    </div>
+
+    <!-- 1. Top Announcement Marquee + Pakiki Blue Header (Official Logo on Right) -->
+    <header class="site-header">
+        <div class="marquee-bar" role="region" aria-label="Opening hours announcement">
+            <div class="animate-marquee marquee-track">
+                <div class="marquee-group">
+                    <span>OPEN DAILY FROM 6:00 AM (PIPLOD) &amp; 11:00 AM (DUMAS) · SPECIALTY COFFEE, SOURDOUGH &amp; PURE VEG KITCHEN</span>
+                    <span class="marquee-sep">-</span>
+                    <span>OPEN DAILY FROM 6:00 AM (PIPLOD) &amp; 11:00 AM (DUMAS) · SPECIALTY COFFEE, SOURDOUGH &amp; PURE VEG KITCHEN</span>
+                    <span class="marquee-sep">-</span>
+                    <span>OPEN DAILY FROM 6:00 AM (PIPLOD) &amp; 11:00 AM (DUMAS) · SPECIALTY COFFEE, SOURDOUGH &amp; PURE VEG KITCHEN</span>
+                    <span class="marquee-sep">-</span>
+                    <span>OPEN DAILY FROM 6:00 AM (PIPLOD) &amp; 11:00 AM (DUMAS) · SPECIALTY COFFEE, SOURDOUGH &amp; PURE VEG KITCHEN</span>
+                    <span class="marquee-sep">-</span>
+                </div>
+                <div class="marquee-group" aria-hidden="true">
+                    <span>OPEN DAILY FROM 6:00 AM (PIPLOD) &amp; 11:00 AM (DUMAS) · SPECIALTY COFFEE, SOURDOUGH &amp; PURE VEG KITCHEN</span>
+                    <span class="marquee-sep">-</span>
+                    <span>OPEN DAILY FROM 6:00 AM (PIPLOD) &amp; 11:00 AM (DUMAS) · SPECIALTY COFFEE, SOURDOUGH &amp; PURE VEG KITCHEN</span>
+                    <span class="marquee-sep">-</span>
+                    <span>OPEN DAILY FROM 6:00 AM (PIPLOD) &amp; 11:00 AM (DUMAS) · SPECIALTY COFFEE, SOURDOUGH &amp; PURE VEG KITCHEN</span>
+                    <span class="marquee-sep">-</span>
+                    <span>OPEN DAILY FROM 6:00 AM (PIPLOD) &amp; 11:00 AM (DUMAS) · SPECIALTY COFFEE, SOURDOUGH &amp; PURE VEG KITCHEN</span>
+                    <span class="marquee-sep">-</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="header-bar">
+            <div class="container navbar">
+                <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu">MENU</button>
+
+                <nav id="main-nav" class="nav-links" aria-label="Primary navigation">
+                    <ul>
+                        <li><button type="button" class="nav-scroll-btn" data-scroll-target="about">ABOUT US,</button></li>
+                        <li><button type="button" class="nav-scroll-btn" data-scroll-target="gallery">GALLERY,</button></li>
+                        <li><button type="button" class="nav-scroll-btn" data-scroll-target="menu">MENU,</button></li>
+                        <li><button type="button" class="nav-scroll-btn" data-scroll-target="contact">CONTACT,</button></li>
+                        <li><a href="https://www.swiggy.com/city/surat/pakiki-piplod-rest1402067" target="_blank" class="btn-header-pill">ORDER NOW</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Official Pakiki Logo on the Right -->
+                <button type="button" class="brand-logo logo-scroll-btn" data-scroll-target="top" aria-label="Pakiki Cafe Home">
+                    <img src="images/pakiki-logo-light.svg" alt="Pakiki 16 Dimple Row House" class="logo-img-nav">
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 2. Full-Screen Pakiki Blue Hero Section with Floating Line Art & Big Display Type -->
+        <section class="hero-section">
+            <div class="hero-float hero-float-tl animate-float" aria-hidden="true">
+                <svg viewBox="0 0 80 80" fill="none" class="hero-svg-art">
+                    <path d="M18 32 H54 L49 62 H23 Z" stroke="#60A5FA" stroke-width="2.5" stroke-linejoin="round"/>
+                    <path d="M54 38 C64 38 64 52 51 52" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M28 20 C26 14 32 12 30 6" stroke="#E8D538" stroke-width="2.2" stroke-linecap="round"/>
+                    <path d="M40 20 C38 14 44 12 42 6" stroke="#E8D538" stroke-width="2.2" stroke-linecap="round"/>
+                </svg>
+            </div>
+            <div class="hero-float hero-float-tr animate-float-delayed" aria-hidden="true">
+                <svg viewBox="0 0 80 80" fill="none" class="hero-svg-art">
+                    <circle cx="40" cy="40" r="24" stroke="#E8D538" stroke-width="2.5"/>
+                    <path d="M26 42 Q40 26 54 42" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round"/>
+                    <circle cx="40" cy="24" r="4" fill="#60A5FA"/>
+                </svg>
+            </div>
+            <div class="hero-float hero-float-bl animate-float-delayed" aria-hidden="true">
+                <svg viewBox="0 0 80 80" fill="none" class="hero-svg-art">
+                    <path d="M16 58 C28 38 48 24 64 16" stroke="#E8D538" stroke-width="2.4" stroke-linecap="round"/>
+                    <path d="M32 46 C22 42 20 32 28 28 C34 30 38 36 36 44" stroke="#E8D538" stroke-width="2.2" stroke-linecap="round"/>
+                    <path d="M46 34 C56 38 64 34 64 26 C58 22 50 24 46 30" stroke="#60A5FA" stroke-width="2.2" stroke-linecap="round"/>
+                </svg>
+            </div>
+            <div class="hero-float hero-float-br animate-float" aria-hidden="true">
+                <svg viewBox="0 0 80 80" fill="none" class="hero-svg-art">
+                    <path d="M16 36 L40 22 L64 36 L40 48 Z" stroke="#60A5FA" stroke-width="2.5" stroke-linejoin="round"/>
+                    <path d="M16 46 L40 58 L64 46" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M16 56 L40 68 L64 56" stroke="#E8D538" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+
+            <div class="container hero-inner">
+                <div class="hero-center reveal-up">
+                    <h1>Pakiki Cafe</h1>
+                    <p class="hero-desc">SPECIALTY COLD BREWS, ARTISANAL SOURDOUGH TOASTS, AND PURE VEG GLOBAL PLATES. DROP BY PIPLOD FROM 6 AM OR DUMAS ROAD TILL MIDNIGHT.</p>
+
+                    <div class="status-pill">
+                        <span class="status-dot"></span>
+                        <span>OPEN DAILY · PIPLOD 6:00 AM – 11:00 PM · DUMAS 11:00 AM – 12:00 AM</span>
+                    </div>
+                </div>
+
+                <div class="hero-bottom-grid reveal-up">
+                    <div class="hero-meta-left">
+                        <p class="meta-bold">PIPLOD (DRH) &amp; DUMAS (SPD),</p>
+                        <p class="meta-muted">SURAT, GUJARAT</p>
+                    </div>
+
+                    <div class="hero-oval-group">
+                        <a href="https://www.google.com/maps/search/?api=1&amp;query=Pakiki+DRH+16+Dimple+Row+House+Gymkhana+Road+Surat" target="_blank" class="oval-btn oval-sky">GET DIRECTIONS</a>
+                        <button type="button" class="oval-btn oval-sky" data-scroll-target="gallery">EXPLORE GALLERY</button>
+                        <button type="button" class="oval-btn oval-ivory" data-scroll-target="menu">VIEW THE MENU</button>
+                        <a href="https://www.swiggy.com/city/surat/pakiki-piplod-rest1402067" target="_blank" class="oval-btn oval-yellow">FIND US ON SWIGGY</a>
+                    </div>
+
+                    <div class="hero-meta-right">
+                        <p class="meta-bold">4.6 ★ DUMAS · 4.3 ★ PIPLOD</p>
+                        <p class="meta-muted">OPENS 6:00 AM · ₹400–1,200</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. About Section with Big Overlapping Tilted Cards -->
+        <section id="about" class="about-section">
+            <div class="container about-grid">
+                <div class="about-cards-wrap">
+                    <div class="tilted-card tilted-left">
+                        <div class="tilted-photo-box">
+                            <img src="images/cafe-interior.jpg" alt="Pakiki Cafe Piplod coffee counter">
+                            <div class="tilted-overlay">
+                                <span class="card-kicker">PIPLOD · DRH</span>
+                                <h3>6:00 AM Coffee &amp; Patio</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tilted-card tilted-right">
+                        <div class="tilted-photo-box">
+                            <img src="images/avocado-toast.jpg" alt="Pakiki Cafe artisanal avocado sourdough toast">
+                            <div class="tilted-overlay">
+                                <span class="card-kicker">DUMAS ROAD · SPD</span>
+                                <h3>Sourdough &amp; Cold Brews</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-copy reveal-up">
+                    <h2 class="display-blue">Welcome to Pakiki</h2>
+                    <p class="about-body">Tucked into the quiet lanes of Piplod and stretching out to Dumas Road, Pakiki is Surat's favourite neighborhood coffee house for early risers, remote workers, and late-night foodies. From 6 AM barrel-aged cold brews to midnight katsu curry bowls, every plate is crafted 100% vegetarian with Jain and vegan options.</p>
+                    <p class="about-lead">Drop by our Piplod or Dumas Road outpost, grab a board game with friends, and see why Surat keeps coming back.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. "Every day a reason" Big Slow Horizontal Drift Marquee -->
+        <section class="drift-section">
+            <div class="container drift-header reveal-up">
+                <h2 class="display-navy">Every day a reason</h2>
+                <p class="drift-sub">6 AM ESPRESSO RUNS, PET-FRIENDLY PATIOS, AND COUNTERS PACKED WITH SOURDOUGH TOASTS, COLD BREWS, AND COMFORT BOWLS. THIS IS WHAT MAKES PAKIKI A SURAT RITUAL.</p>
+            </div>
+
+            <div class="drift-viewport">
+                <div class="animate-gallery-drift drift-track">
+                    <div class="drift-group">
+                        <a href="#contact" class="drift-card drift-gift">
+                            <span class="drift-icon">🎁</span>
+                            <h3>Reserve a Pakiki table</h3>
+                            <p>HOSTING A BIRTHDAY BRUNCH OR GROUP MEETUP? BOOK YOUR TABLE AT PIPLOD OR DUMAS ROAD.</p>
+                        </a>
+                        <div class="drift-card drift-photo">
+                            <img src="images/cold-brew.jpg" alt="Barrel Aged Cold Brew">
+                            <div class="drift-photo-overlay">
+                                <span class="drift-tag">COFFEE BAR</span>
+                                <h3>Barrel Aged Cold Brew</h3>
+                                <p>₹575 · Ginger Ale</p>
+                            </div>
+                        </div>
+                        <div class="drift-card drift-photo">
+                            <img src="images/matcha-freddo.jpg" alt="Matcha Freddo">
+                            <div class="drift-photo-overlay">
+                                <span class="drift-tag">MATCHA BAR</span>
+                                <h3>Matcha Freddo</h3>
+                                <p>₹425 · House Foam</p>
+                            </div>
+                        </div>
+                        <div class="drift-card drift-photo">
+                            <img src="images/avocado-toast.jpg" alt="Avocado Cream Cheese Toast">
+                            <div class="drift-photo-overlay">
+                                <span class="drift-tag">SOURDOUGH</span>
+                                <h3>Avocado Cream Cheese</h3>
+                                <p>₹455 · Cherry Tomatoes</p>
+                            </div>
+                        </div>
+                        <div class="drift-card drift-photo">
+                            <img src="images/malfatti.jpg" alt="Malfatti with Sourdough">
+                            <div class="drift-photo-overlay">
+                                <span class="drift-tag">ITALIAN</span>
+                                <h3>Malfatti w/ Sourdough</h3>
+                                <p>₹565 · Butter Marinara</p>
+                            </div>
+                        </div>
+                        <div class="drift-card drift-photo">
+                            <img src="images/katsu-curry.jpg" alt="Japanese Katsu Curry">
+                            <div class="drift-photo-overlay">
+                                <span class="drift-tag">CHEF SPECIAL</span>
+                                <h3>Japanese Katsu Curry</h3>
+                                <p>₹645 · Steamed Rice</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="drift-group" aria-hidden="true">
+                        <a href="#contact" class="drift-card drift-gift">
+                            <span class="drift-icon">🎁</span>
+                            <h3>Reserve a Pakiki table</h3>
+                            <p>HOSTING A BIRTHDAY BRUNCH OR GROUP MEETUP? BOOK YOUR TABLE AT PIPLOD OR DUMAS ROAD.</p>
+                        </a>
+                        <div class="drift-card drift-photo">
+                            <img src="images/cold-brew.jpg" alt="Barrel Aged Cold Brew">
+                            <div class="drift-photo-overlay">
+                                <span class="drift-tag">COFFEE BAR</span>
+                                <h3>Barrel Aged Cold Brew</h3>
+                                <p>₹575 · Ginger Ale</p>
+                            </div>
+                        </div>
+                        <div class="drift-card drift-photo">
+                            <img src="images/matcha-freddo.jpg" alt="Matcha Freddo">
+                            <div class="drift-photo-overlay">
+                                <span class="drift-tag">MATCHA BAR</span>
+                                <h3>Matcha Freddo</h3>
+                                <p>₹425 · House Foam</p>
+                            </div>
+                        </div>
+                        <div class="drift-card drift-photo">
+                            <img src="images/avocado-toast.jpg" alt="Avocado Cream Cheese Toast">
+                            <div class="drift-photo-overlay">
+                                <span class="drift-tag">SOURDOUGH</span>
+                                <h3>Avocado Cream Cheese</h3>
+                                <p>₹455 · Cherry Tomatoes</p>
+                            </div>
+                        </div>
+                        <div class="drift-card drift-photo">
+                            <img src="images/malfatti.jpg" alt="Malfatti with Sourdough">
+                            <div class="drift-photo-overlay">
+                                <span class="drift-tag">ITALIAN</span>
+                                <h3>Malfatti w/ Sourdough</h3>
+                                <p>₹565 · Butter Marinara</p>
+                            </div>
+                        </div>
+                        <div class="drift-card drift-photo">
+                            <img src="images/katsu-curry.jpg" alt="Japanese Katsu Curry">
+                            <div class="drift-photo-overlay">
+                                <span class="drift-tag">CHEF SPECIAL</span>
+                                <h3>Japanese Katsu Curry</h3>
+                                <p>₹645 · Steamed Rice</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container drift-cta-wrap reveal-up">
+                <button type="button" class="oval-btn oval-navy" data-scroll-target="gallery">OPEN FULL GALLERY</button>
+            </div>
+        </section>
+
+        <!-- 5. Inside Pakiki Full Gallery (All 10 Real Photos) -->
+        <section id="gallery" class="gallery-section">
+            <div class="container">
+                <div class="section-top-flex reveal-up">
+                    <div>
+                        <p class="eyebrow-blue">PIPLOD &amp; DUMAS ROAD ALBUM · ALL 10 SIGNATURES</p>
+                        <h2 class="display-navy">Inside Pakiki</h2>
+                    </div>
+                    <p class="section-side-note">EARLY 6 AM COFFEE RUNS, SOURDOUGH TOASTS, GLOBAL COMFORT BOWLS, AND LATE-NIGHT DUMAS DRIVES.</p>
+                </div>
+
+                <div class="gallery-grid reveal-up">
+                    <article class="gallery-tile tile-tall tile-wide">
+                        <img src="images/cafe-interior.jpg" alt="Pakiki Cafe Piplod coffee counter and sunlit patio">
+                        <div class="tile-overlay">
+                            <p class="tile-kicker">Piplod DRH · Opens 6:00 AM</p>
+                            <h3>Early-Bird Coffee Counter</h3>
+                        </div>
+                    </article>
+
+                    <article class="gallery-tile tile-tall">
+                        <img src="images/cold-brew.jpg" alt="Barrel Aged Cold Brew over crystal ice">
+                        <div class="tile-overlay">
+                            <p class="tile-kicker">Coffee Bar · ₹395 – ₹575</p>
+                            <h3>Barrel Aged Cold Brew</h3>
+                        </div>
+                    </article>
+
+                    <article class="gallery-tile">
+                        <img src="images/matcha-freddo.jpg" alt="Matcha Freddo with house cream foam">
+                        <div class="tile-overlay">
+                            <p class="tile-kicker">Matcha Bar · ₹425</p>
+                            <h3>Matcha Freddo</h3>
+                        </div>
+                    </article>
+
+                    <article class="gallery-tile">
+                        <img src="images/frappe.jpg" alt="OG Frappe and iced coffee">
+                        <div class="tile-overlay">
+                            <p class="tile-kicker">Signature Pour · ₹325</p>
+                            <h3>OG Frappe &amp; Iced Lattes</h3>
+                        </div>
+                    </article>
+
+                    <article class="gallery-tile">
+                        <img src="images/avocado-toast.jpg" alt="Avocado Cream Cheese Sourdough Toast">
+                        <div class="tile-overlay">
+                            <p class="tile-kicker">Sourdough · ₹455</p>
+                            <h3>Avocado Cream Cheese Toast</h3>
+                        </div>
+                    </article>
+
+                    <article class="gallery-tile">
+                        <img src="images/mushroom-toast.jpg" alt="Mushroom Hummus Sourdough Toast">
+                        <div class="tile-overlay">
+                            <p class="tile-kicker">Piplod Brunch · ₹365</p>
+                            <h3>Mushroom Hummus Toast</h3>
+                        </div>
+                    </article>
+
+                    <article class="gallery-tile">
+                        <img src="images/malfatti.jpg" alt="Malfatti with artisanal sourdough">
+                        <div class="tile-overlay">
+                            <p class="tile-kicker">Italian Mains · ₹565</p>
+                            <h3>Malfatti w/ Sourdough</h3>
+                        </div>
+                    </article>
+
+                    <article class="gallery-tile">
+                        <img src="images/soba-noodles.jpg" alt="Pure Veg Soba Noodles Bowl">
+                        <div class="tile-overlay">
+                            <p class="tile-kicker">100% Pure Veg · ₹525</p>
+                            <h3>Soba Noodles Bowl</h3>
+                        </div>
+                    </article>
+
+                    <article class="gallery-tile tile-tall tile-wide">
+                        <img src="images/katsu-curry.jpg" alt="Japanese Katsu Curry with steamed rice">
+                        <div class="tile-overlay">
+                            <p class="tile-kicker">Chef Special · ₹645</p>
+                            <h3>Japanese Katsu Curry</h3>
+                        </div>
+                    </article>
+
+                    <article class="gallery-tile tile-tall">
+                        <img src="images/nachos-fries.jpg" alt="Loaded Nachos and French Fries with dips">
+                        <div class="tile-overlay">
+                            <p class="tile-kicker">Shareables · ₹345 – ₹465</p>
+                            <h3>Loaded Nachos &amp; Fries</h3>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Traditional Paper-List Menu (Corrected Sections) -->
+        <section id="menu" class="paper-menu-section">
+            <div class="container">
+                <div class="paper-menu-sheet reveal-up">
+                    <div class="paper-menu-header">
+                        <div>
+                            <h2 class="paper-menu-title">Cafe Menu</h2>
+                            <p class="paper-menu-sub">100% PURE VEG · JAIN &amp; VEGAN OPTIONS · ROUGHLY ₹400–1,200 FOR TWO</p>
+                        </div>
+                        <img src="images/pakiki-logo-dark.svg" alt="Pakiki 16 Dimple Row House" class="paper-menu-logo">
+                    </div>
+
+                    <div class="paper-menu-columns">
+                        <!-- Left Column -->
+                        <div class="paper-col">
+                            <!-- Highlighted Featured Card -->
+                            <div class="menu-featured-card">
+                                <h3>Brew of the month</h3>
+                                <p class="featured-name">BARREL AGED COLD BREW W/ GINGER ALE</p>
+                                <p class="featured-desc">Oak-aged specialty cold brew slow-steeped in small batches and lifted with crisp ginger ale. Served chilled over crystal ice—best paired with our Avocado Cream Cheese Toast.</p>
+                                <span class="featured-price">₹ 575</span>
+                            </div>
+
+                            <!-- Iced Coffees & Matcha -->
+                            <div class="menu-category-block">
+                                <h3 class="menu-cat-heading">Iced Coffees &amp; Matcha</h3>
+                                <ul class="paper-list">
+                                    <li><span class="item-name">ICED LATTE</span><span class="item-dots"></span><span class="item-price-pill">₹ 295</span></li>
+                                    <li><span class="item-name">OG FRAPPE</span><span class="item-dots"></span><span class="item-price-pill">₹ 325</span></li>
+                                    <li><span class="item-name">COLD BREW W/ TONIC</span><span class="item-dots"></span><span class="item-price-pill">₹ 345</span></li>
+                                    <li><span class="item-name">BARREL AGED COLD BREW</span><span class="item-dots"></span><span class="item-price-pill">₹ 395</span></li>
+                                    <li><span class="item-name">CRANBERRY COLDBREW TONIC</span><span class="item-dots"></span><span class="item-price-pill">₹ 395</span></li>
+                                    <li><span class="item-name">ORANGE ESPRESSO TONIC</span><span class="item-dots"></span><span class="item-price-pill">₹ 395</span></li>
+                                    <li><span class="item-name">ORANGE COLD BREW TONIC</span><span class="item-dots"></span><span class="item-price-pill">₹ 395</span></li>
+                                    <li><span class="item-name">MATCHA FREDDO</span><span class="item-dots"></span><span class="item-price-pill">₹ 425</span></li>
+                                    <li><span class="item-name">BARREL AGED COLD BREW W/ TONIC</span><span class="item-dots"></span><span class="item-price-pill">₹ 575</span></li>
+                                </ul>
+                            </div>
+
+                            <!-- Sourdough & Sandwiches -->
+                            <div class="menu-category-block">
+                                <h3 class="menu-cat-heading">Sourdough &amp; Sandwiches</h3>
+                                <ul class="paper-list">
+                                    <li><span class="item-name">MUSHROOM HUMMUS TOAST</span><span class="item-dots"></span><span class="item-price-pill">₹ 365</span></li>
+                                    <li><span class="item-name">PERI PERI PANEER TOAST</span><span class="item-dots"></span><span class="item-price-pill">₹ 375</span></li>
+                                    <li><span class="item-name">MUSHROOM MOZZARELLA SANDWICH</span><span class="item-dots"></span><span class="item-price-pill">₹ 425</span></li>
+                                    <li><span class="item-name">AVOCADO CREAM CHEESE TOAST</span><span class="item-dots"></span><span class="item-price-pill">₹ 455</span></li>
+                                    <li><span class="item-name">PERI PERI CRISPY PANEER SANDWICH</span><span class="item-dots"></span><span class="item-price-pill">₹ 475</span></li>
+                                    <li><span class="item-name">LOADED VEGGIE W/ AVOCADO SANDWICH</span><span class="item-dots"></span><span class="item-price-pill">₹ 525</span></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Right Column -->
+                        <div class="paper-col">
+                            <!-- Rice Bowls & Mains -->
+                            <div class="menu-category-block">
+                                <h3 class="menu-cat-heading">Rice Bowls &amp; Mains</h3>
+                                <ul class="paper-list">
+                                    <li><span class="item-name">SOBA NOODLES</span><span class="item-dots"></span><span class="item-price-pill">₹ 525</span></li>
+                                    <li><span class="item-name">PANEER STEAK W/ HERB RICE</span><span class="item-dots"></span><span class="item-price-pill">₹ 545</span></li>
+                                    <li><span class="item-name">TERIYAKI TOFU BOWL</span><span class="item-dots"></span><span class="item-price-pill">₹ 545</span></li>
+                                    <li><span class="item-name">FALAFEL BOWL</span><span class="item-dots"></span><span class="item-price-pill">₹ 545</span></li>
+                                    <li><span class="item-name">PANEER MUSHROOM KEEMA W/ PARATHA</span><span class="item-dots"></span><span class="item-price-pill">₹ 545</span></li>
+                                    <li><span class="item-name">MALFATTI W/ SOURDOUGH</span><span class="item-dots"></span><span class="item-price-pill">₹ 565</span></li>
+                                    <li><span class="item-name">MEXICAN SKILLET RICE</span><span class="item-dots"></span><span class="item-price-pill">₹ 565</span></li>
+                                    <li><span class="item-name">PANEER SZECHUAN W/ JASMINE RICE</span><span class="item-dots"></span><span class="item-price-pill">₹ 565</span></li>
+                                    <li><span class="item-name">MEDITERRANEAN QUINOA BOWL</span><span class="item-dots"></span><span class="item-price-pill">₹ 565</span></li>
+                                    <li><span class="item-name">JAPANESE KATSU CURRY</span><span class="item-dots"></span><span class="item-price-pill">₹ 645</span></li>
+                                </ul>
+                            </div>
+
+                            <!-- Small Plates & Sides (Separated!) -->
+                            <div class="menu-category-block">
+                                <h3 class="menu-cat-heading">Small Plates &amp; Sides</h3>
+                                <ul class="paper-list">
+                                    <li><span class="item-name">FRENCH FRIES WITH DIPS</span><span class="item-dots"></span><span class="item-price-pill">₹ 345</span></li>
+                                    <li><span class="item-name">LOADED NACHOS</span><span class="item-dots"></span><span class="item-price-pill">₹ 465</span></li>
+                                </ul>
+                            </div>
+
+                            <!-- Bakery & Sweets (Pure Desserts Only!) -->
+                            <div class="menu-category-block">
+                                <h3 class="menu-cat-heading">Bakery &amp; Sweets</h3>
+                                <ul class="paper-list">
+                                    <li><span class="item-name">DOUBLE CHOCOLATE CHIP COOKIE</span><span class="item-dots"></span><span class="item-price-pill">₹ 240</span></li>
+                                    <li><span class="item-name">BROWN BUTTER CHOCOLATE CHIP COOKIE</span><span class="item-dots"></span><span class="item-price-pill">₹ 240</span></li>
+                                    <li><span class="item-name">KUNAFA BROWNIE</span><span class="item-dots"></span><span class="item-price-pill">₹ 270</span></li>
+                                    <li><span class="item-name">CHOCOLATE WALNUT BANANA BREAD</span><span class="item-dots"></span><span class="item-price-pill">₹ 300</span></li>
+                                    <li><span class="item-name">DATES &amp; OATS CAKE (VEGAN / GF)</span><span class="item-dots"></span><span class="item-price-pill">₹ 450</span></li>
+                                    <li><span class="item-name">BELGIAN CHOCOLATE CAKE</span><span class="item-dots"></span><span class="item-price-pill">₹ 570</span></li>
+                                    <li><span class="item-name">BISCOFF TRES LECHES</span><span class="item-dots"></span><span class="item-price-pill">₹ 675</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Sticky Scroll Reviews Section (5 Alternating Cards) -->
+        <section id="reviews" class="reviews-section">
+            <div class="container reviews-container">
+                <div class="reviews-sticky-bg">
+                    <h2 class="reviews-huge-title">Reviews</h2>
+                    <p class="reviews-rating">4.6 ★ DUMAS · 4.3 ★ PIPLOD · 450+ REVIEWS</p>
+                </div>
+
+                <div class="reviews-cards-stack">
+                    <article class="review-card review-left reveal-up">
+                        <p class="review-stars">★★★★★</p>
+                        <p class="review-text">"THE SNOW CAP AND VIETNAMESE COFFEE ARE HANDS DOWN MUST-TRIES IN PIPLOD. OPENING AT 6 AM MAKES IT MY GO-TO MORNING RITUAL."</p>
+                        <div class="review-meta">
+                            <span>[TO REPLACE: GUEST NAME]</span>
+                            <span>PAKIKI DRH · PIPLOD</span>
+                        </div>
+                    </article>
+
+                    <article class="review-card review-right reveal-up">
+                        <p class="review-stars">★★★★★</p>
+                        <p class="review-text">"LOVED THE BARREL AGED COLD BREW WITH GINGER ALE AND THE AVOCADO CREAM CHEESE SOURDOUGH TOAST. CLEAN, CALM VIBE AND SUPER ATTENTIVE STAFF."</p>
+                        <div class="review-meta">
+                            <span>[TO REPLACE: GUEST NAME]</span>
+                            <span>PAKIKI DRH · PIPLOD</span>
+                        </div>
+                    </article>
+
+                    <article class="review-card review-left reveal-up">
+                        <p class="review-stars">★★★★★</p>
+                        <p class="review-text">"SUCH A GREAT PET-FRIENDLY SPOT IN SURAT. WE BROUGHT OUR DOG FOR BRUNCH, PLAYED BOARD GAMES, AND SHARED THE MALFATTI WITH SOURDOUGH."</p>
+                        <div class="review-meta">
+                            <span>[TO REPLACE: GUEST NAME]</span>
+                            <span>PIPLOD · PET-FRIENDLY</span>
+                        </div>
+                    </article>
+
+                    <article class="review-card review-right reveal-up">
+                        <p class="review-stars">★★★★★</p>
+                        <p class="review-text">"PAKIKI SPD ON DUMAS ROAD HAS SUCH A REFINED EVENING ATMOSPHERE. THE JAPANESE KATSU CURRY AND BISCOFF TRES LECHES WERE WORTH EVERY BITE."</p>
+                        <div class="review-meta">
+                            <span>[TO REPLACE: GUEST NAME]</span>
+                            <span>PAKIKI SPD · DUMAS ROAD</span>
+                        </div>
+                    </article>
+
+                    <article class="review-card review-left reveal-up">
+                        <p class="review-stars">★★★★★</p>
+                        <p class="review-text">"CHOCOLATE WALNUT BANANA BREAD AND MATCHA FREDDO WITH FREE WI-FI—HONESTLY ONE OF THE BEST PLACES TO WORK OR UNWIND IN SURAT."</p>
+                        <div class="review-meta">
+                            <span>[TO REPLACE: GUEST NAME]</span>
+                            <span>SURAT, GUJARAT</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Full-Bleed Pakiki Blue "Here we brew" CTA Section with Corner Botanicals -->
+        <section class="blue-cta-section">
+            <div class="corner-art corner-tl" aria-hidden="true"></div>
+            <div class="corner-art corner-tr" aria-hidden="true"></div>
+            <div class="corner-art corner-bl" aria-hidden="true"></div>
+            <div class="corner-art corner-br" aria-hidden="true"></div>
+
+            <div class="container coral-cta-inner reveal-up">
+                <h2 class="display-white">Here we brew</h2>
+                <div class="hero-oval-group">
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query=Pakiki+DRH+16+Dimple+Row+House+Gymkhana+Road+Surat" target="_blank" class="oval-btn oval-navy">GET DIRECTIONS</a>
+                    <button type="button" class="oval-btn oval-white-outline" data-scroll-target="gallery">EXPLORE GALLERY</button>
+                    <button type="button" class="oval-btn oval-white-outline" data-scroll-target="menu">VIEW THE MENU</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 9. Exact Screenshot-Matched Editorial Footer -->
+    <footer id="contact" class="site-footer">
+        <div class="container">
+            <div class="footer-top-layout">
+                <!-- Left Column: Navigation -->
+                <div class="footer-nav-grid">
+                    <span class="footer-label">NAVIGATION</span>
+                    <ul class="footer-list">
+                        <li><button type="button" class="footer-scroll-btn" data-scroll-target="top">HOME</button></li>
+                        <li><button type="button" class="footer-scroll-btn" data-scroll-target="gallery">GALLERY</button></li>
+                        <li><button type="button" class="footer-scroll-btn" data-scroll-target="menu">MENU</button></li>
+                        <li><button type="button" class="footer-scroll-btn" data-scroll-target="about">ABOUT US</button></li>
+                        <li><button type="button" class="footer-scroll-btn" data-scroll-target="reviews">REVIEWS</button></li>
+                        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Pakiki+DRH+16+Dimple+Row+House+Gymkhana+Road+Surat" target="_blank">DIRECTIONS</a></li>
+                    </ul>
+                </div>
+
+                <!-- Middle Column: Socials, Contact, Address -->
+                <div class="footer-info-stack">
+                    <div class="footer-info-row">
+                        <span class="footer-label">SOCIALS</span>
+                        <ul class="footer-list">
+                            <li><a href="https://www.instagram.com/pakikisurat/?hl=en" target="_blank">INSTAGRAM (@PAKIKISURAT)</a></li>
+                            <li><a href="https://www.swiggy.com/city/surat/pakiki-piplod-rest1402067" target="_blank">SWIGGY (ORDER)</a></li>
+                            <li><a href="https://www.swiggy.com/restaurants/surat/sultanabad/pakiki-1370321/dineout" target="_blank">SWIGGY (RESERVE)</a></li>
+                            <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Pakiki+SPD+Sultanabad+Dumas+Road+Surat" target="_blank">GOOGLE MAPS</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-info-row">
+                        <span class="footer-label">CONTACT</span>
+                        <div class="footer-values">
+                            <p><a href="tel:+919016699649">+91 90166 99649 (PIPLOD)</a></p>
+                            <p><a href="tel:+919274499649">+91 92744 99649 (DUMAS)</a></p>
+                        </div>
+                    </div>
+
+                    <div class="footer-info-row">
+                        <span class="footer-label">ADDRESS</span>
+                        <div class="footer-values">
+                            <p>16, DIMPLE ROW HOUSE, GYMKHANA ROAD, PIPLOD, SURAT 395007</p>
+                            <p>SULTANABAD – DUMAS ROAD, AMBAWADI, DUMAS, SURAT 394550</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Opening Hours White Card with Dotted Leaders -->
+                <div class="footer-hours-card">
+                    <p class="footer-label">OPENING HOURS</p>
+                    <ul class="hours-list">
+                        <li><span>PIPLOD (MON – FRI)</span><span class="hours-dots"></span><span>6:00 AM – 11:00 PM</span></li>
+                        <li><span>PIPLOD (SAT – SUN)</span><span class="hours-dots"></span><span>6:00 AM – 11:30 PM</span></li>
+                        <li><span>DUMAS (MON – FRI)</span><span class="hours-dots"></span><span>11:00 AM – 12:00 AM</span></li>
+                        <li><span>DUMAS (SAT – SUN)</span><span class="hours-dots"></span><span>8:00 AM – 12:00 AM</span></li>
+                    </ul>
+                    <p class="hours-tip">TIP: VISIT PIPLOD AT 6:00 AM FOR EARLY-BIRD SPECIALTY COFFEE &amp; PATIO SEATING.</p>
+                </div>
+            </div>
+
+            <!-- Huge Display Footer Headline -->
+            <div class="footer-big-banner">
+                SEE <em>YOU</em> AT PAKIKI
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 PAKIKI CAFE SURAT &nbsp;&middot;&nbsp; ₹400–1,200 FOR TWO</span>
+                <span>PIPLOD &amp; DUMAS ROAD, SURAT</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

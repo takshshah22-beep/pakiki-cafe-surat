@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14365D"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="matcha" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6B8E4E"/>
+      <stop offset="55%" stop-color="#88B064"/>
+      <stop offset="100%" stop-color="#F6F6F2"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <circle cx="300" cy="225" r="145" fill="#1D4ED8" opacity="0.45"/>
+  <ellipse cx="300" cy="365" rx="90" ry="16" fill="#071526" opacity="0.5"/>
+  <path d="M230 135 L370 135 L352 348 C350 358 250 358 248 348 Z" fill="#FFFFFF" opacity="0.18" stroke="#FFFFFF" stroke-width="3"/>
+  <path d="M236 175 L364 175 L348 342 C346 350 254 350 252 342 Z" fill="url(#matcha)"/>
+  <path d="M234 170 Q300 155 366 170 L364 192 Q300 202 236 192 Z" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="260" y="200" width="34" height="34" rx="6" fill="#FFFFFF" opacity="0.32" transform="rotate(12 277 217)"/>
+  <rect x="308" y="210" width="32" height="32" rx="6" fill="#FFFFFF" opacity="0.28" transform="rotate(-14 324 226)"/>
+  <path d="M332 95 L308 290" stroke="#F6F6F2" stroke-width="8" stroke-linecap="round"/>
+</svg>
