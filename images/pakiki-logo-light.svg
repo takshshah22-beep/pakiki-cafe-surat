@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 95" fill="none">
+  <!-- P -->
+  <path d="M22 62 V14 H42 C55 14 62 21 62 30 C62 39 55 46 42 46 H22" stroke="#F6F6F2" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter"/>
+  <!-- A (chevron without crossbar) + Macron bar above -->
+  <line x1="80" y1="14" x2="122" y2="14" stroke="#F6F6F2" stroke-width="6.5" stroke-linecap="square"/>
+  <path d="M77 62 L101 24 L125 62" stroke="#F6F6F2" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter"/>
+  <!-- K -->
+  <path d="M148 14 V62 M186 14 L152 38 L187 62" stroke="#F6F6F2" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter"/>
+  <!-- I -->
+  <line x1="210" y1="14" x2="210" y2="62" stroke="#F6F6F2" stroke-width="6.5" stroke-linecap="square"/>
+  <!-- K -->
+  <path d="M236 14 V62 M274 14 L240 38 L275 62" stroke="#F6F6F2" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter"/>
+  <!-- I -->
+  <line x1="298" y1="14" x2="298" y2="62" stroke="#F6F6F2" stroke-width="6.5" stroke-linecap="square"/>
+  <!-- Subtitle -->
+  <text x="160" y="84" text-anchor="middle" fill="#F6F6F2" font-family="DM Sans, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3.5">16 DIMPLE ROW HOUSE</text>
+</svg>
